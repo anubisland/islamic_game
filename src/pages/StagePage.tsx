@@ -664,7 +664,7 @@ export function StagePage({ stage, difficulty = "normal", onSetDifficulty, onCom
                 )}
                 <button
                   onClick={() => {
-                    const text = `🕌 ${t.home.title}\n📖 ${stage.title}\n⭐ ${stars === 3 ? "★★★" : stars === 2 ? "★★" : "★"} (${score}/${shuffledQuestions.length})\n🔗 https://anubisland.github.io/islamic_game`;
+                    const text = `🕌 ${t.home.title}\n📖 ${stage.title}\n⭐ ${stars === 3 ? "★★★" : stars === 2 ? "★★" : "★"} (${score}/${shuffledQuestions.length})\n🔗 ${window.location.origin}${import.meta.env.BASE_URL}`;
                     if (navigator.share) {
                       navigator.share({ title: t.home.title, text });
                     } else {
